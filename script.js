@@ -1,6 +1,6 @@
 // MANTRA V2
 // Add your WhatsApp Business number here. International format, WITHOUT +, spaces or dashes.
-const WHATSAPP_NUMBER = "YOUR_WHATSAPP_NUMBER";
+const WHATSAPP_NUMBER = "989383623885";
 
 const state = { step: 1, goal: "", name: "", business: "", about: "", audience: "", needs: "", references: "", timeline: "", budget: "Not sure yet" };
 
